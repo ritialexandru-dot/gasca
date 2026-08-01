@@ -1,0 +1,11 @@
+# setările locale ale uneltelor — conțin căi de pe calculatorul tău
+.claude/
+
+# gunoi de sistem
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# fișiere temporare de lucru
+_test.js
+*.log
